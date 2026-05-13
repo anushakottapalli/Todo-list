@@ -1,0 +1,128 @@
+/* App.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #74ebd5, #9face6);
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* Main container */
+div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Form styling */
+.form {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+  display: flex;
+  gap: 10px;
+}
+
+.form input {
+  padding: 12px;
+  width: 280px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.form input:focus {
+  border-color: #6c63ff;
+}
+
+.form button {
+  padding: 12px 18px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #574bdb;
+}
+
+/* Todo cards */
+.todo {
+  background: white;
+  width: 500px;
+  margin-bottom: 15px;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.todo h2 {
+  font-size: 18px;
+  color: #333;
+  flex: 1;
+}
+
+/* Buttons */
+.todo button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.todo .btn {
+  background: #ff4d4d;
+}
+
+.todo .btn:hover {
+  background: #e63939;
+}
+
+.todo button:last-child {
+  background: #28a745;
+}
+
+.todo button:last-child:hover {
+  background: #218838;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .todo,
+  .form {
+    width: 95%;
+    flex-direction: column;
+  }
+
+  .form input {
+    width: 100%;
+  }
+
+  .todo {
+    align-items: flex-start;
+  }
+
+  .todo button {
+    width: 100%;
+  }
+}
